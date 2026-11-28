@@ -2,7 +2,7 @@
     "manifestVersion": 1,
     "id": "build-release-task",
     "name": "Sec1 Security for Azure DevOps",
-    "version": "2.2.4",
+    "version": "2.2.5",
     "publisher": "Sec1",
     "targets": [
         {
